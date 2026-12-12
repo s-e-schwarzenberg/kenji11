@@ -227,8 +227,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <!-- Isolated Robot Showcase -->
         <div class="lg:col-span-6 flex justify-center">
-          <div class="w-full max-w-md rounded-xl overflow-hidden border border-dark-outline-variant bg-dark-surface-container-lowest">
-            <img src="roboter.jpeg" title="KENJI 1.1." alt="KENJI 1.1." class="w-full h-auto block">
+          <div id="kenji-zoom-box" class="w-full max-w-md rounded-xl overflow-hidden border border-dark-outline-variant bg-dark-surface-container-lowest cursor-zoom-in">
+            <img id="kenji-zoom-img" src="roboter.jpeg" title="KENJI 1.1." alt="KENJI 1.1." class="w-full h-auto block transition-transform duration-150 ease-out" style="transform-origin: 50% 50%; will-change: transform, transform-origin;">
           </div>
         </div>
       </section>
@@ -629,6 +629,32 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       if (btnEn) btnEn.addEventListener('click', function () { setLang('en'); });
       if (btnJp) btnJp.addEventListener('click', function () { setLang('jp'); });
+
+      // Mouseover Zoom for KENJI 1.1. Robot Showcase
+      var zoomBox = document.getElementById('kenji-zoom-box');
+      var zoomImg = document.getElementById('kenji-zoom-img');
+      if (zoomBox && zoomImg) {
+        var zoomScale = 1.75;
+        function updateZoomOrigin(clientX, clientY) {
+          var rect = zoomBox.getBoundingClientRect();
+          var x = ((clientX - rect.left) / rect.width) * 100;
+          var y = ((clientY - rect.top) / rect.height) * 100;
+          x = Math.max(0, Math.min(100, x));
+          y = Math.max(0, Math.min(100, y));
+          zoomImg.style.transformOrigin = x + '% ' + y + '%';
+        }
+        zoomBox.addEventListener('mouseenter', function (e) {
+          zoomImg.style.transform = 'scale(' + zoomScale + ')';
+          updateZoomOrigin(e.clientX, e.clientY);
+        });
+        zoomBox.addEventListener('mousemove', function (e) {
+          updateZoomOrigin(e.clientX, e.clientY);
+        });
+        zoomBox.addEventListener('mouseleave', function () {
+          zoomImg.style.transform = 'scale(1)';
+          zoomImg.style.transformOrigin = '50% 50%';
+        });
+      }
     })();
   </script>
 
