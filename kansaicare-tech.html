@@ -1,0 +1,631 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kansai Care Technologies Inc. — KENJI 1.1.</title>
+  <link rel="canonical" href="https://kenji11.de/kansaicare-tech.html">
+  <meta name="description" content="Fictional product page of Kansai Care Technologies Inc. from the satirical novel KENJI 1.1.: medical care robotics and dark clinical satire.">
+  <meta name="keywords" content="KENJI 1.1, Kenji, Kansai Care Technologies, care robot, satire, AI, novel, Osaka">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Kansai Care Technologies Inc. — KENJI 1.1.">
+  <meta property="og:title" content="Kansai Care Technologies Inc. — KENJI 1.1.">
+  <meta property="og:description" content="Fictional product page of Kansai Care Technologies Inc. from the satirical novel KENJI 1.1.: medical care robotics and dark clinical satire.">
+  <meta property="og:url" content="https://kenji11.de/kansaicare-tech.html">
+  <meta property="og:image" content="https://kenji11.de/roboter.jpeg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-cyan': '#2ED1F3',
+        'accent-satire': '#B80760',
+        'amazon-yellow': '#FFD814',
+        'on-amazon-yellow': '#0F1111',
+        'amazon-yellow-hover': '#F7CA00',
+        'amazon-yellow-border': '#E6B800',
+        'light-primary': '#0A2D4D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#001830',
+        'light-on-primary-container': '#D2E4FF',
+        'light-secondary': '#B80760',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9E2',
+        'light-on-secondary-container': '#59002A',
+        'light-surface': '#A3C7AD',
+        'light-surface-container-lowest': '#EDF6EF',
+        'light-surface-container-low': '#94BA9E',
+        'light-surface-container': '#B5D4BD',
+        'light-surface-container-high': '#C8E2CE',
+        'light-on-surface': '#092238',
+        'light-on-surface-variant': '#1B3B54',
+        'light-outline': '#436083',
+        'light-outline-variant': '#7BA186',
+        'dark-primary': '#38BDF8',
+        'dark-on-primary': '#051426',
+        'dark-primary-container': '#0E2E52',
+        'dark-on-primary-container': '#BAE6FD',
+        'dark-secondary': '#1E3A5F',
+        'dark-on-secondary': '#E0F2FE',
+        'dark-secondary-container': '#142D4F',
+        'dark-on-secondary-container': '#D2E4FF',
+        'dark-surface': '#071426',
+        'dark-surface-container-lowest': '#040D1A',
+        'dark-surface-container-low': '#0A1A30',
+        'dark-surface-container': '#0E223D',
+        'dark-surface-container-high': '#142D4F',
+        'dark-on-surface': '#EAF3FF',
+        'dark-on-surface-variant': '#A8C3E0',
+        'dark-outline': '#4B6B91',
+        'dark-outline-variant': '#1D385C',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Kansai Care Technologies Inc. — KENJI 1.1.",
+    "isPartOf": {
+      "@type": "Book",
+      "name": "KENJI 1.1. — oder wie man einen Pflegeroboter finanziert"
+    },
+    "inLanguage": ["en", "ja"],
+    "url": "https://kenji11.de/kansaicare-tech.html",
+    "image": "https://kenji11.de/roboter.jpeg",
+    "description": "Fictional product page from the satirical novel KENJI 1.1. depicting the imaginary care robot KENJI 1.1. and Kansai Care Technologies Inc."
+  }
+  </script>
+  <link rel="stylesheet" href="fonts.css">
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="w-full border-b border-dark-outline-variant bg-dark-surface-container-low sticky top-0 z-20">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="index.html" title="Startseite KENJI 1.1." class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-on-surface hover:bg-dark-secondary transition-colors duration-state-change">
+            <!-- 1. arrow_back -->
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Kenji11.de</span>
+          </a>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Kansai Care Technologies Inc.</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">OSAKA · MEDICAL ROBOTICS DIVISION</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <button type="button" id="open-pricing-modal" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-xs bg-dark-primary text-dark-on-primary hover:bg-dark-on-primary-container px-gutter-md py-gutter-sm rounded-md font-label transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <!-- 2. payments -->
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+              <circle cx="12" cy="12" r="2"></circle>
+              <path d="M6 12h.01M18 12h.01"></path>
+            </svg>
+            <span data-design-text-token="label-lg" class="text-label-lg font-label" data-i18n="pricebutton">Pricing & Sales</span>
+          </button>
+
+          <!-- Language Switcher EN / JP -->
+          <div class="inline-flex items-center rounded-full bg-dark-surface-container border border-dark-outline-variant p-gutter-xs" role="group" aria-label="Language switcher">
+            <button type="button" id="lang-en" title="English" class="px-gutter-md py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition-colors duration-state-change">EN</button>
+            <button type="button" id="lang-jp" title="Japanese" class="px-gutter-md py-gutter-xs rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition-colors duration-state-change">日本語</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-6xl mx-auto px-page-margin py-section flex flex-col gap-section">
+
+      <!-- Product Hero with Isolated Robot -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="inline-flex w-fit items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant">
+            <!-- 3. verified -->
+            <svg class="w-4 h-4 text-dark-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2l2.4 2.4 3.4-.4.9 3.3 2.9 1.7-1.2 3.2 1.2 3.2-2.9 1.7-.9 3.3-3.4-.4L12 22l-2.4-2.4-3.4.4-.9-3.3-2.9-1.7 1.2-3.2-1.2-3.2 2.9-1.7.9-3.3 3.4.4L12 2z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary" data-i18n="heroBadge">DIN EN ISO 13482 CERTIFIED · SERIES 1.1</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h1 data-component-id="typography-display-dark" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface">
+              KENJI 1.1.
+            </h1>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-primary" data-i18n="heroSubtitle">
+              Your Care, Our Intelligence.
+            </p>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-i18n="heroDesc">
+              Engineered in Osaka for modern clinical wards. KENJI 1.1. combines 180 kg ergonomic lifting power, tissue-sensitive e-Skin actuators, and NeoCortex-M medical intelligence in a friendly, patient-accepted silhouette.
+            </p>
+          </div>
+
+          <!-- Key Telemetry Strip -->
+          <div class="grid grid-cols-3 gap-gutter-md">
+            <div class="bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-lg" class="font-mono text-title-lg text-dark-primary tabular-nums">180 kg</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant" data-i18n="specLift">Lift Capacity</span>
+            </div>
+            <div class="bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-lg" class="font-mono text-title-lg text-dark-primary tabular-nums">47</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant" data-i18n="specLang">Languages</span>
+            </div>
+            <div class="bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-lg" class="font-mono text-title-lg text-dark-primary tabular-nums">UV-C</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant" data-i18n="specHygiene">Hygiene Bay</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Isolated Robot Showcase -->
+        <div class="lg:col-span-6 flex justify-center">
+          <div class="w-full max-w-md rounded-xl overflow-hidden border border-dark-outline-variant bg-dark-surface-container-lowest">
+            <img src="roboter.jpeg" title="KENJI 1.1." alt="KENJI 1.1." class="w-full h-auto block">
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Capabilities (10 Features from Novel) -->
+      <section class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase" data-i18n="featEyebrow">Technical Specifications</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface" data-i18n="featTitle">
+            Clinical Capabilities & Architecture
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Feature 1: accessibility_new -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <svg class="w-5 h-5 text-dark-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="5" r="2"></circle>
+                <path d="M5 9h14"></path>
+                <path d="M12 9v5"></path>
+                <path d="M12 14l-3 6"></path>
+                <path d="M12 14l3 6"></path>
+              </svg>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="f1t">All-in-One Patient Care</h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="f1d">Ergonomic lifting and repositioning of patients up to 180 kg with zero strain on ward staff.</p>
+          </article>
+
+          <!-- Feature 2: touch_app -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <svg class="w-5 h-5 text-dark-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 11V6a2 2 0 0 0-4 0v5"></path>
+                <path d="M14 10V4a2 2 0 0 0-4 0v6"></path>
+                <path d="M10 10.5V6a2 2 0 0 0-4 0v8"></path>
+                <path d="M6 14a6 6 0 0 0 6 6h2a6 6 0 0 0 6-6v-2a2 2 0 0 0-4 0"></path>
+              </svg>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="f2t">Precision e-Skin Sensorics</h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="f2d">Flexible pressure-sensor network across cushioned arm pads for tissue-gentle, sensitive contact.</p>
+          </article>
+
+          <!-- Feature 3: precision_manufacturing -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <svg class="w-5 h-5 text-dark-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="18" width="16" height="3" rx="1"></rect>
+                <path d="M8 18l4-7 5 3"></path>
+                <circle cx="12" cy="11" r="2"></circle>
+                <path d="M17 14l3-4"></path>
+              </svg>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="f3t">Auxiliary Fine-Motor Arm</h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="f3d">Dedicated high-precision secondary manipulator for delicate tasks such as gripping small items or tablets.</p>
+          </article>
+
+          <!-- Feature 4: cleaning_services -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <svg class="w-5 h-5 text-dark-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v4"></path>
+                <path d="M5 7h14"></path>
+                <path d="M7 7l-2 13h14l-2-13"></path>
+                <path d="M10 13v4"></path>
+                <path d="M14 13v4"></path>
+              </svg>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="f4t">Autonomous Hygiene & Care</h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="f4d">Clinical-standard bed making paired with an integrated 3-stage HEPA micro-dust surface extraction system.</p>
+          </article>
+
+          <!-- Feature 5: monitor_heart -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <svg class="w-5 h-5 text-dark-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="14" rx="2"></rect>
+                <path d="M6 11h3l2-3 2 6 2-3h3"></path>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+              </svg>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="f5t">Extended Sensorics & Diagnostics</h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="f5d">Contactless measurement of pulse, blood pressure, and skin temperature via infrared thermography and breath radar.</p>
+          </article>
+
+          <!-- Feature 6: psychology -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <svg class="w-5 h-5 text-dark-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 4a6 6 0 0 0-6 6c0 2 1 3.5 2 4.5V18h8v-3.5c1-1 2-2.5 2-4.5a6 6 0 0 0-6-6z"></path>
+                <line x1="9" y1="21" x2="15" y2="21"></line>
+                <path d="M12 7v6"></path>
+                <path d="M9.5 10h5"></path>
+              </svg>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="f6t">NeoCortex-M Medical AI</h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="f6d">Adaptive super-AI with deep clinical expertise, answering medical queries and running automated drug-interaction checks.</p>
+          </article>
+
+          <!-- Feature 7: assignment_turned_in -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <svg class="w-5 h-5 text-dark-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="4" width="14" height="17" rx="2"></rect>
+                <path d="M9 4h6v2H9z"></path>
+                <polyline points="9 13 11 15 15 11"></polyline>
+              </svg>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="f7t">Seamless Ward Documentation</h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="f7d">Gapless, real-time transfer of all nursing interventions and vitals directly into digital hospital records.</p>
+          </article>
+
+          <!-- Feature 8: translate -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <svg class="w-5 h-5 text-dark-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 6h10"></path>
+                <path d="M9 4v2"></path>
+                <path d="M6 12c2-2 4-4 5-6"></path>
+                <path d="M6 6c1 3 3 5 6 7"></path>
+                <path d="M14 20l4-9 4 9"></path>
+                <path d="M15.5 17h5"></path>
+              </svg>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="f8t">47-Language Fluency</h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="f8d">Read-aloud and simultaneous translation across 47 languages and regional dialects for effortless patient rapport.</p>
+          </article>
+
+          <!-- Feature 9: sanitization -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <svg class="w-5 h-5 text-dark-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3c-3 4-5 6.5-5 9.5a5 5 0 0 0 10 0C17 9.5 15 7 12 3z"></path>
+                <path d="M12 10v5"></path>
+                <path d="M9.5 12.5h5"></path>
+              </svg>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="f9t">Abdominal Hygiene Cassette</h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="f9d">Integrated UV-C and ultrasonic cleaning bay for automated sterilization and reuse of medical silicone gloves.</p>
+          </article>
+
+          <!-- Feature 10: verified_user -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm bg-dark-surface-container border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <svg class="w-5 h-5 text-dark-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l7 3v6c0 5-3 8-7 9-4-1-7-4-7-9V6l7-3z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="f10t">Global Certifications & Compliance</h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="f10d">Fully certified to DIN EN ISO 13482 with regulatory clearances for Japan, Korea, the USA, and the entire EU.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Clinical Testimonials -->
+      <section class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase" data-i18n="revEyebrow">Field Reports</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface" data-i18n="revTitle">
+            Trusted by Leading Clinics Worldwide
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-md items-stretch">
+          <article class="h-full flex flex-col justify-between gap-gutter-md bg-dark-surface-container-high border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface text-pretty" data-i18n="r1q">
+              “Since deploying the new Kenji 1.1 on our geriatric ward, the physical burden on our nursing staff has dropped drastically. Automated repositioning in particular noticeably spares our nurses' backs.”
+            </p>
+            <footer class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-dark-outline-variant">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Park Jonji</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Seoul · Hospital Logistics</span>
+            </footer>
+          </article>
+
+          <article class="h-full flex flex-col justify-between gap-gutter-md bg-dark-surface-container-high border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface text-pretty" data-i18n="r2q">
+              “First-class integration capability with our digital documentation system. The automated charting function saves a solid two hours of pure desk work per shift.”
+            </p>
+            <footer class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-dark-outline-variant">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Dr. Takashi T.</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Osaka · Clinical Operations</span>
+            </footer>
+          </article>
+
+          <article class="h-full flex flex-col justify-between gap-gutter-md bg-dark-surface-container-high border border-dark-outline-variant rounded-lg p-gutter-lg">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface text-pretty" data-i18n="r3q">
+              “A technological milestone. Its seamless integration into our daily clinical routine and high acceptance among patients exceed even our highest expectations.”
+            </p>
+            <footer class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-dark-outline-variant">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Prof. Dr. med. L. A. von Wartburg</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">Privatklinik Zürich</span>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Official Fan Shop Teaser -->
+      <section class="bg-dark-surface-container-low border border-dark-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary uppercase" data-i18n="shopEyebrow">Kansai Care Store</span>
+            <h2 data-design-text-token="headline-md" class="font-title text-headline-md text-dark-on-surface" data-i18n="shopTitle">Official KENJI 1.1. Merch & Clinical Accessories</h2>
+          </div>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface-variant" data-i18n="shopNote">Catalog Preview</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="bg-dark-surface-container border border-dark-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="merch-tshirt.jpeg" alt="T-Shirt KENJI 1.1." title="T-Shirt KENJI 1.1." class="w-full h-auto block">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="merch1">KENJI T-Shirt</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">“Your Care, Our Intelligence”</span>
+            </div>
+          </div>
+          <div class="bg-dark-surface-container border border-dark-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="merch-figur.jpeg" alt="Figure KENJI 1.1." title="Figure KENJI 1.1." class="w-full h-auto block">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="merch2">Mini-Kenji Figure</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="merch3">1:12 Collector Edition</span>
+            </div>
+          </div>
+          <div class="bg-dark-surface-container border border-dark-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="merch-cap.jpeg" alt="Cap KENJI 1.1." title="Cap KENJI 1.1." class="w-full h-auto block">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="merch4">KENJI Baseball Cap</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="merch5"></span>
+            </div>
+          </div>
+          <div class="bg-dark-surface-container border border-dark-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="merch-towel.jpeg" alt="Towel KENJI 1.1." title="Towel KENJI 1.1." class="w-full h-auto block">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface" data-i18n="merch6">Grip-Arm Towel</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant" data-i18n="merch7"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer with Fictional Disclaimer -->
+    <footer class="w-full border-t border-dark-outline-variant bg-light-surface-container-low">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <p data-design-text-token="label-sm" class="font-body text-label-sm text-dark-on-surface-variant max-w-2xl text-pretty" style="color:black;">
+          Hinweis: Diese Website ist rein fiktiv und gehört zum satirischen Roman „KENJI 1.1. — oder wie man einen Pflegeroboter finanziert“ von S. E. Schwarzenberg. Weder die Kansai Care Technologies Inc. noch das Produkt KENJI 1.1. und die Merchandising-Artikel existieren in der Realität.
+        </p>
+        <div class="flex items-center gap-gutter-lg shrink-0">
+          <a href="impressum.html" title="Impressum und Datenschutz" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface hover:underline" style="color:black;">
+            <span data-design-text-token="label-lg">Impressum & Datenschutz</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Pricing Modal ("Preise & Vertrieb") -->
+  <dialog id="pricing-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-standard-01-title" aria-describedby="modal-standard-01-desc modal-standard-01-body" class="bg-dark-surface-container text-dark-on-surface border border-dark-outline rounded-xl p-gutter-xl max-w-lg w-full backdrop:bg-dark-surface-container-lowest/80">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h2 id="modal-standard-01-title" data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface" data-i18n="priceh">Pricing & Sales</h2>
+        <p id="modal-standard-01-desc" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary" data-i18n="pricen">Kansai Care Technologies Inc. · Fictional Notice</p>
+      </div>
+      <!-- 14. close -->
+      <button type="button" id="close-pricing-modal" aria-label="Close dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:bg-dark-secondary transition-colors duration-state-change">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </header>
+
+    <div class="flex flex-col sm:flex-row items-center gap-gutter-lg" style="margin-bottom:30px;">
+      <div class="w-36 h-36 shrink-0 rounded-xl overflow-hidden border border-dark-outline-variant bg-dark-surface-container-lowest">
+        <img src="sad-kenji.png" alt="Sad Kenji" title="Sad Kenji" class="w-full h-full object-cover block">
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface text-pretty" data-i18n="price1">
+          Dear visitor! This is the fictional website of the fictional company <strong>Kansai Care Technologies Inc.</strong>
+        </p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-i18n="price2">
+          Just like the company itself, the care robot KENJI 1.1. unfortunately does not exist (yet?) and therefore cannot be purchased.
+        </p>
+      </div>
+    </div>
+
+    <div id="modal-standard-01-body" class="bg-dark-surface-container-lowest border border-dark-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md">
+      <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-i18n="price3">
+        For the actual satirical novel around Sebastian Oliveri, Röberhorst, and KENJI 1.1., please visit the main page.
+      </p>
+      <div class="flex items-center justify-end gap-gutter-sm">
+        <a href="index.html" class="inline-flex items-center gap-gutter-xs bg-dark-primary text-dark-on-primary hover:bg-dark-on-primary-container px-gutter-md py-gutter-sm rounded-md font-label text-label-lg transition-colors duration-state-change">
+          <span data-i18n="priceBack">Back to KENJI 1.1.</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      var modal = document.getElementById('pricing-modal');
+      var openBtn = document.getElementById('open-pricing-modal');
+      var closeBtn = document.getElementById('close-pricing-modal');
+      if (openBtn && modal && typeof modal.showModal === 'function') {
+        openBtn.addEventListener('click', function () { modal.showModal(); });
+      }
+      if (closeBtn && modal) {
+        closeBtn.addEventListener('click', function () { modal.close(); });
+      }
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) modal.close();
+        });
+      }
+
+      var translations = {
+        jp: {
+          pricebutton: '価格・お問い合わせ',
+          heroBadge: 'DIN EN ISO 13482 認証取得 · シリーズ 1.1',
+          heroSubtitle: 'あなたのケアに、私たちの知性を。',
+          heroDesc: '現代の病棟のために大阪で設計されたKENJI 1.1.は、最大180kgのエルゴノミック介助力、組織に優しいe-Skinアクチュエータ、医療AI「NeoCortex-M」を親しみやすいフォルムに統合しました。',
+          specLift: '最大可搬重量',
+          specLang: '対応言語数',
+          specHygiene: '衛生ベイ',
+          featEyebrow: '技術仕様',
+          featTitle: '臨床機能とアーキテクチャ',
+          f1t: 'オールインワン患者ケア',
+          f1d: '最大180kgまでの移乗・体位変換を人間工学に基づきサポートし、病棟スタッフの負担を軽減します。',
+          f2t: '高精度 e-Skin センサ',
+          f2d: 'クッションアームパッド全体に配置された柔軟な圧力センサ網により、繊細で優しい接触を実現します。',
+          f3t: '補助ファインモータアーム',
+          f3d: '小物やタブレットの把持など、繊細な作業を担う高精度サブマニピュレータを搭載しています。',
+          f4t: '自律型衛生・ベッドケア',
+          f4d: '医療基準のベッドメイキングと、3段階HEPA微細粉塵吸引システムを統合しています。',
+          f5t: '拡張センサ＆バイタル診断',
+          f5d: '赤外線サーモグラフィと呼吸レーダにより、脈拍・血圧・皮膚温を非接触で測定します。',
+          f6t: '医療AI NeoCortex-M',
+          f6d: '深い臨床知見を備えた適応型スーパーAIが、医療質問への回答や薬物相互作用チェックを行います。',
+          f7t: 'シームレスな病棟記録連携',
+          f7d: '看護処置やバイタルデータをリアルタイムかつ途切れなく電子カルテへ反映します。',
+          f8t: '47言語フル対応',
+          f8d: '47言語および地域方言での読み上げ・同時通訳により、患者様との円滑な意思疎通を支援します。',
+          f9t: '腹部ハイジーンカセット',
+          f9d: 'UV-Cと超音波洗浄ベイを内蔵し、医療用シリコングローブの自動殺菌・再利用に対応します。',
+          f10t: '国際認証・コンプライアンス',
+          f10d: 'DIN EN ISO 13482 認証を取得し、日本・韓国・米国・EU全域での運用基準に適合しています。',
+          revEyebrow: '導入事例・声',
+          revTitle: '世界中の先進医療機関から信頼',
+          r1q: '「老年病棟に新型Kenji 1.1を導入して以来、看護スタッフの身体的負担が大きく下がりました。特に自動体位変換は看護師の腰への負担を確実に減らしてくれます。」',
+          r2q: '「デジタル記録システムとの連携性が非常に高く、自動チャート作成機能により1シフトあたり約2時間の事務作業を削減できています。」',
+          r3q: '「技術的なマイルストーンです。日々の臨床ルーティンへの自然な溶け込みと患者様からの高い受容性は、私たちの期待をさらに上回っています。」',
+          shopEyebrow: '関西ケアストア',
+          shopTitle: 'KENJI 1.1. 公式グッズ＆臨床アクセサリ',
+          shopNote: 'カタログプレビュー',
+          merch1: 'KENJI Tシャツ',
+          merch2: 'ミニKENJI フィギュア',
+          merch3: '1:12 コレクターズエディション',
+          merch4: 'KENJI ベースボールキャップ',
+          merch6: 'グリップアームタオル',
+          priceh: '価格・販売について',
+          pricen: 'Kansai Care Technologies Inc. · フィクション案内',
+          price1: 'ご訪問ありがとうございます。こちらは架空の企業 <strong>Kansai Care Technologies Inc.</strong> のフィクションサイトです。',
+          price2: '企業設定と同じく、介護ロボット KENJI 1.1. も（まだ？）実在しないため、ご購入いただくことはできません。',
+          price3: 'ゼバスティアン・オリヴェリ、レーバーホルスト、そして KENJI 1.1. をめぐる実際の風刺小説については、メインページをご覧ください。',
+          priceBack: 'KENJI 1.1. メインページへ'
+        }
+      };
+
+      var originals = {};
+      document.querySelectorAll('[data-i18n]').forEach(function (el) {
+        var key = el.getAttribute('data-i18n');
+        originals[key] = el.innerHTML;
+      });
+
+      var btnEn = document.getElementById('lang-en');
+      var btnJp = document.getElementById('lang-jp');
+
+      function setLang(lang) {
+        document.documentElement.lang = lang === 'jp' ? 'ja' : 'en';
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (lang === 'jp' && translations.jp[key] !== undefined) {
+            el.innerHTML = translations.jp[key];
+          } else if (originals[key] !== undefined) {
+            el.innerHTML = originals[key];
+          }
+        });
+        if (btnEn && btnJp) {
+          if (lang === 'jp') {
+            btnJp.className = 'px-gutter-md py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition-colors duration-state-change';
+            btnEn.className = 'px-gutter-md py-gutter-xs rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition-colors duration-state-change';
+          } else {
+            btnEn.className = 'px-gutter-md py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition-colors duration-state-change';
+            btnJp.className = 'px-gutter-md py-gutter-xs rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm transition-colors duration-state-change';
+          }
+        }
+      }
+
+      if (btnEn) btnEn.addEventListener('click', function () { setLang('en'); });
+      if (btnJp) btnJp.addEventListener('click', function () { setLang('jp'); });
+    })();
+  </script>
+
+</body></html>

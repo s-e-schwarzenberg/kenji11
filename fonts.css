@@ -1,0 +1,58 @@
+@font-face {
+  font-display: swap;
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/commissioner-v24-latin-regular.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-weight: 500;
+  src: url('fonts/commissioner-v24-latin-500.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-weight: 600;
+  src: url('fonts/commissioner-v24-latin-600.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-weight: 700;
+  src: url('fonts/commissioner-v24-latin-700.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Crimson Pro';
+  font-style: normal;
+  font-weight: 600;
+  src: url('fonts/crimson-pro-v28-latin-600.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Crimson Pro';
+  font-style: normal;
+  font-weight: 700;
+  src: url('fonts/crimson-pro-v28-latin-700.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Source Code Pro';
+  font-style: normal;
+  font-weight: 500;
+  src: url('fonts/source-code-pro-v32-latin-500.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Source Code Pro';
+  font-style: normal;
+  font-weight: 600;
+  src: url('fonts/source-code-pro-v32-latin-600.woff2') format('woff2');
+}
